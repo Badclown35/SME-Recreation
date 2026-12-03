@@ -46,9 +46,9 @@
     var title = entry.title || entry.name || "Untitled game";
     var rawLaunch = entry.launchUrl || entry.src || "";
     var rawImage = entry.thumbnail || entry.image || "";
-    var launchUrl = resolveCatalogAsset(rawLaunch, "launch", isSmeRecord);
+    var launchUrl = /^proxy(?:#|$)/i.test(rawLaunch) ? "" : resolveCatalogAsset(rawLaunch, "launch", isSmeRecord);
     var thumbnail = resolveCatalogAsset(rawImage, "image", isSmeRecord);
-    var id = entry.id == null ? "catalog-entry-" + index : String(entry.id);
+    var id = entry.catalogKey || (entry.id == null ? "catalog-entry-" + index : String(entry.id));
     var category = entry.category || entry.type || "Uncategorized";
 
     return {
