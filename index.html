@@ -61,7 +61,7 @@
       <button type="button" class="icon-button" id="game-close" aria-label="Close game">×</button>
     </div>
     <div class="game-frame-wrap">
-      <iframe id="game-frame" title="Game window" allow="fullscreen; autoplay; gamepad; clipboard-read; clipboard-write" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <iframe id="game-frame" title="Game window" sandbox="allow-scripts allow-forms allow-pointer-lock allow-presentation" allow="fullscreen; autoplay; gamepad" referrerpolicy="strict-origin-when-cross-origin"></iframe>
     </div>
     <p class="dialog-note" id="active-game-note">Only load games from sources you trust.</p>
   </dialog>
