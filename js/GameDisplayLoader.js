@@ -29,7 +29,7 @@
       '<div class="game-card-body"><h3>' + escapeHtml(game.title) + '</h3>' +
       '<p>' + escapeHtml(game.description || "No description available yet.") + '</p>' +
       '<div class="game-card-footer"><span class="game-category">' + escapeHtml(game.category || "Uncategorized") + '</span>' +
-      '<button class="play-button" type="button" data-launch="' + escapeHtml(game.id) + '">Play</button></div>' +
+      '<button class="play-button" type="button" data-launch="' + escapeHtml(game.id) + '"' + (game.launchUrl ? "" : " disabled") + '>' + (game.launchUrl ? "Play" : "Pending") + '</button></div>' +
       '<small class="license-note">' + escapeHtml(license) + '</small></div></article>';
   }
 
@@ -75,7 +75,7 @@
   function launchGame(id) {
     var game = games.find(function (entry) { return entry.id === id; });
     if (!game) return;
-    var url = safeLocalOrHttpsUrl(game.launchUrl);
+    var url = game.launchUrl ? safeLocalOrHttpsUrl(game.launchUrl) : null;
     if (!url) {
       window.alert("This game has no valid launch URL yet.");
       return;
