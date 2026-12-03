@@ -1,213 +1,2975 @@
 {
-  "version": 2,
-  "catalogSource": "SME-style records supplied by the user; curated starter subset",
+  "version": 3,
+  "catalogSource": "User-provided SME games.json export",
+  "recordCount": 327,
+  "note": "Original catalog fields are preserved. catalogKey is a unique launcher key; license and hosting remain unverified.",
   "games": [
     {
+      "id": "tpdusk",
+      "image": "appicon/tpdusk.webp",
+      "src": "apps/tpdusk/",
+      "name": "The Legend of Zelda: Twilight Princess",
+      "isolated": true,
+      "catalogKey": "tpdusk",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "tloz",
+      "image": "appicon/tloz.webp",
+      "src": "apps/emulatorjs/auto.html#n64/Legend%20of%20Zelda%2C%20The%20-%20Ocarina%20of%20Time%20(Europe)%20(En%2CFr%2CDe).z64",
+      "name": "The Legend of Zelda: Ocarina of Time",
+      "catalogKey": "tloz",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "tlozmm",
+      "image": "appicon/tlozmm.webp",
+      "src": "apps/emulatorjs/auto.html#n64/Legend%20of%20Zelda%2C%20The%20-%20Majora's%20Mask%20(Europe)%20(En%2CFr%2CDe%2CEs).z64",
+      "name": "The Legend of Zelda: Majora's Mask",
+      "catalogKey": "tlozmm",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "house-of-hazards",
+      "image": "appicon/house-of-hazards.png?fix",
+      "src": "apps/house-of-hazzards/",
+      "name": "House of Hazards",
+      "catalogKey": "house-of-hazards",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "gunspin",
+      "image": "appicon/gunspin.png",
+      "src": "apps/gunspin/",
+      "name": "GunSpin",
+      "catalogKey": "gunspin",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
       "id": "chess-classic",
-      "title": "Chess Classic",
-      "description": "A classic strategy board game.",
-      "category": "Board & Puzzle",
-      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/chess-classic.jpg",
-      "launchUrl": "https://cdn.startmyeducation.net/apps/chess-classic/",
-      "sourceUrl": "https://startmyeducation.net/",
+      "image": "appicon/chess-classic.jpg",
+      "src": "apps/chess-classic/",
+      "name": "Chess Classic",
+      "catalogKey": "chess-classic",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "web-dashers",
+      "image": "appicon/web-dashers.png",
+      "src": "apps/web-dashers/",
+      "name": "Web Dashers",
+      "catalogKey": "web-dashers",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "half-life-2",
+      "image": "appicon/half-life-2.png",
+      "src": "apps/half-life-2-port/",
+      "name": "Half Life 2",
+      "isolated": true,
+      "catalogKey": "half-life-2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "castlecrashers",
+      "image": "appicon/castlecrashers.png",
+      "src": "apps/castlecrashers/",
+      "name": "Castle Crashers",
+      "isolated": true,
+      "catalogKey": "castlecrashers",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "mc3",
+      "image": "appicon/minecrafticon.webp",
+      "src": "apps/minecraft/26.2-U1/",
+      "name": "Eaglercraft (Minecraft 26.2)",
+      "catalogKey": "mc3",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "SME-Client",
+      "image": "appicon/SMEClient.png",
+      "src": "apps/SMEClient/v1.0.6/?fixembed",
+      "name": "SME Client (Minecraft 1.12.2)",
+      "offline": "offline/Eaglercraft_1.12.2_WASM_Offline_Download.html?v=1.0.6",
+      "cost": "0",
+      "catalogKey": "SME-Client",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "minecraft-story-mode",
+      "image": "appicon/minecraft-story-mode.webp",
+      "src": "apps/minecraft-story-mode/",
+      "name": "Minecraft Story Mode",
+      "isolated": true,
+      "catalogKey": "minecraft-story-mode",
       "license": "UNVERIFIED",
       "hosting": "external-source-pending-review"
     },
     {
       "id": "a-small-world-cup",
-      "title": "A Small World Cup",
-      "description": "A compact soccer game.",
-      "category": "Sports",
-      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/a-small-world-cup.png",
-      "launchUrl": "https://cdn.startmyeducation.net/apps/a-small-world-cup/",
-      "sourceUrl": "https://startmyeducation.net/",
+      "image": "appicon/a-small-world-cup.png",
+      "src": "apps/a-small-world-cup/",
+      "name": "A Small World Cup",
+      "catalogKey": "a-small-world-cup",
       "license": "UNVERIFIED",
       "hosting": "external-source-pending-review"
     },
     {
-      "id": "beatblock",
-      "title": "BeatBlock",
-      "description": "A rhythm-based game.",
-      "category": "Rhythm",
-      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/beatblock.webp",
-      "launchUrl": "https://cdn.startmyeducation.net/apps/beatblock/",
-      "sourceUrl": "https://startmyeducation.net/",
+      "id": "omori",
+      "image": "appicon/omori.png",
+      "src": "apps/omori-fixed/?patch2",
+      "name": "OMORI",
+      "catalogKey": "omori",
       "license": "UNVERIFIED",
       "hosting": "external-source-pending-review"
     },
     {
-      "id": "super-liquid-soccer",
-      "title": "Super Liquid Soccer",
-      "description": "A soccer game.",
-      "category": "Sports",
-      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/superliquidsoccer.webp",
-      "launchUrl": "https://cdn.startmyeducation.net/apps/superliquidsoccer/",
-      "sourceUrl": "https://startmyeducation.net/",
+      "id": "Hollow-Knight",
+      "image": "appicon/Hollow-Knight.png",
+      "src": "apps/Hollow-Knight/?fx",
+      "name": "Hollow Knight",
+      "catalogKey": "Hollow-Knight",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "endacopia",
+      "image": "appicon/endacopia.png",
+      "src": "apps/endacopia/",
+      "name": "Endacopia",
+      "catalogKey": "endacopia",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "superliquidsoccer.webp",
+      "image": "appicon/superliquidsoccer.webp",
+      "src": "apps/superliquidsoccer/",
+      "name": "Super Liquid Soccer",
+      "catalogKey": "superliquidsoccer.webp",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "raldis-crackhouse",
+      "image": "appicon/raldis-crackhouse.png",
+      "src": "apps/raldis-crackhouse/",
+      "name": "Raldi's Crackhouse",
+      "catalogKey": "raldis-crackhouse",
       "license": "UNVERIFIED",
       "hosting": "external-source-pending-review"
     },
     {
       "id": "nubbys-number-factory",
-      "title": "Nubby's Number Factory",
-      "description": "A number-focused game.",
-      "category": "Puzzle & Learning",
-      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/nubbys-number-factory.png",
-      "launchUrl": "https://cdn.startmyeducation.net/apps/nubbys-number-factory/",
-      "sourceUrl": "https://startmyeducation.net/",
+      "image": "appicon/nubbys-number-factory.png",
+      "src": "apps/nubbys-number-factory/",
+      "name": "Nubby's Number Factory",
+      "catalogKey": "nubbys-number-factory",
       "license": "UNVERIFIED",
       "hosting": "external-source-pending-review"
     },
     {
-      "id": "minesweeper-plus",
-      "title": "Minesweeper Plus",
-      "description": "A classic logic puzzle.",
-      "category": "Board & Puzzle",
-      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/minesweeper-plus.png",
-      "launchUrl": "https://cdn.startmyeducation.net/apps/minesweeper-plus",
-      "sourceUrl": "https://startmyeducation.net/",
+      "id": "portal",
+      "image": "appicon/portal.webp",
+      "src": "apps/portal/?showloadingscreen",
+      "name": "Portal",
+      "isolated": true,
+      "catalogKey": "portal",
       "license": "UNVERIFIED",
       "hosting": "external-source-pending-review"
     },
     {
-      "id": "2048",
-      "title": "2048",
-      "description": "Combine matching tiles to reach the target number.",
-      "category": "Puzzle & Learning",
-      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/2048.png",
-      "launchUrl": "https://cdn.startmyeducation.net/apps/2048/",
-      "sourceUrl": "https://startmyeducation.net/",
+      "id": "vice-city",
+      "image": "appicon/vice.webp",
+      "src": "apps/vice-city/?oihsergjiso",
+      "name": "GTA: Vice City",
+      "catalogKey": "vice-city",
       "license": "UNVERIFIED",
       "hosting": "external-source-pending-review"
     },
     {
-      "id": "block-blast",
-      "title": "Block Blast!",
-      "description": "A block-placement puzzle.",
-      "category": "Puzzle & Learning",
-      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/blockblast.jpg",
-      "launchUrl": "https://cdn.startmyeducation.net/apps/blockblast/",
-      "sourceUrl": "https://startmyeducation.net/",
+      "id": "beatblock",
+      "image": "appicon/beatblock.webp",
+      "src": "apps/beatblock/?luibjkguikbjguoihoihu",
+      "name": "BeatBlock",
+      "isolated": true,
+      "catalogKey": "beatblock",
       "license": "UNVERIFIED",
       "hosting": "external-source-pending-review"
     },
     {
-      "id": "tetris",
-      "title": "Tetris",
-      "description": "A classic falling-block puzzle.",
-      "category": "Puzzle & Learning",
-      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/tetris.png",
-      "launchUrl": "https://cdn.startmyeducation.net/apps/tetris",
-      "sourceUrl": "https://startmyeducation.net/",
+      "id": "ac-gamecube",
+      "image": "appicon/ac_gamecube.png?v=1.0",
+      "src": "apps/ac-gamecube/?v=1.0",
+      "name": "Animal Crossing",
+      "catalogKey": "ac-gamecube",
       "license": "UNVERIFIED",
       "hosting": "external-source-pending-review"
     },
     {
-      "id": "pac-man",
-      "title": "Pac-Man",
-      "description": "A classic maze game.",
-      "category": "Arcade",
-      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/pacman.png",
-      "launchUrl": "https://cdn.startmyeducation.net/apps/pacman/",
-      "sourceUrl": "https://startmyeducation.net/",
+      "id": "Hammy-Home",
+      "image": "appicon/Hammy-Home.webp",
+      "src": "apps/Hammy-Home/?version2",
+      "name": "Hammy Home",
+      "catalogKey": "Hammy-Home",
       "license": "UNVERIFIED",
       "hosting": "external-source-pending-review"
     },
     {
-      "id": "sushi-cat",
-      "title": "Sushi Cat",
-      "description": "A casual physics puzzle.",
-      "category": "Puzzle & Learning",
-      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/sushi.jpg",
-      "launchUrl": "https://cdn.startmyeducation.net/apps/papas/Sushi-Cat.html",
-      "sourceUrl": "https://startmyeducation.net/",
+      "id": "muddy-heights",
+      "image": "appicon/muddyheights.jpg",
+      "src": "apps/muddy-heights",
+      "name": "Muddy Heights",
+      "catalogKey": "muddy-heights",
       "license": "UNVERIFIED",
       "hosting": "external-source-pending-review"
     },
     {
-      "id": "jelly-truck",
-      "title": "Jelly Truck",
-      "description": "A physics-based driving puzzle.",
-      "category": "Arcade",
-      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/jellytruck.png",
-      "launchUrl": "https://cdn.startmyeducation.net/apps/jellytruck/",
-      "sourceUrl": "https://startmyeducation.net/",
+      "id": "pixelclient",
+      "image": "appicon/pixel.png",
+      "src": "apps/Pixel-Client",
+      "name": "Pixel Client (Minecraft)",
+      "catalogKey": "pixelclient",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "driven-wild",
+      "image": "appicon/driven-wild.jpg",
+      "src": "apps/driven-wild",
+      "name": "Driven Wild",
+      "catalogKey": "driven-wild",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "jumbo-mario",
+      "image": "appicon/jumbo-mario.webp",
+      "src": "apps/jumbo-mario",
+      "name": "Jumbo Mario",
+      "catalogKey": "jumbo-mario",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "tuffclient",
+      "image": "appicon/tuff.png",
+      "src": "apps/tuff-clients/play.html?updatedagain",
+      "name": "Tuff Client (Minecraft 1.12)",
+      "offline": "offline/minecraft/Tuff_Client_Offline_WASM.html",
+      "cost": "10",
+      "catalogKey": "tuffclient",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "mc2",
+      "image": "appicon/minecrafticon.webp",
+      "src": "apps/minecraft/1.12.2/",
+      "offline": "offline/minecraft/Eaglercraft_1.12.2_WASM_Offline_Download.html",
+      "cost": "10",
+      "name": "Eaglercraft (Minecraft 1.12)",
+      "catalogKey": "mc2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "bart-bash",
+      "image": "appicon/bart-bash.jpg",
+      "src": "apps/bart-bash/",
+      "name": "Bart Bash",
+      "catalogKey": "bart-bash",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "resident-evil-directors-cut",
+      "image": "appicon/resident-evil-directors-cut.webp",
+      "src": "apps/emulatorjs/auto.html#psx/Resident%20Evil%20-%20Director's%20Cut%20(USA).bin",
+      "name": "Resident Evil: Directors Cut",
+      "catalogKey": "resident-evil-directors-cut",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "bart-blast",
+      "image": "appicon/bart-blast.png",
+      "src": "apps/bart-blast/?itchfix",
+      "name": "Bart Blast",
+      "catalogKey": "bart-blast",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "space-waves",
+      "image": "appicon/space-waves.png",
+      "src": "apps/space-waves/?fixed",
+      "name": "Space Waves",
+      "catalogKey": "space-waves",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "1datedanger",
+      "image": "appicon/1datedanger.png",
+      "src": "apps/1-date-danger/",
+      "name": "1 Date Danger",
+      "catalogKey": "1datedanger",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "gacha",
+      "image": "appicon/gacha.jpeg",
+      "src": "apps/gacha/",
+      "name": "One Trillion Free Draws",
+      "catalogKey": "gacha",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "lacysflashgames",
+      "image": "appicon/lacysflashgames.png",
+      "src": "apps/lacysflashgames/",
+      "name": "Lacy's Flash Games",
+      "catalogKey": "lacysflashgames",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "temple-run-2",
+      "image": "appicon/temple-run-2.png",
+      "src": "apps/temple-run-2/",
+      "name": "Temple Run 2",
+      "catalogKey": "temple-run-2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "stardew",
+      "image": "appicon/stardew.webp",
+      "src": "apps/stardew/",
+      "name": "Stardew Valley",
+      "catalogKey": "stardew",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "rayman2",
+      "image": "appicon/rayman2.webp",
+      "src": "apps/emulatorjs/auto.html#psx/rayman2.pbp",
+      "name": "Rayman 2",
+      "catalogKey": "rayman2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "fancy4",
+      "image": "appicon/fancy4.png",
+      "src": "apps/papas/auto.html?url=fpa-world-4-part-2.swf",
+      "name": "Fancy Pants Adventure 4 Part 2",
+      "catalogKey": "fancy4",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "fancy4",
+      "image": "appicon/fancy4.png",
+      "src": "apps/papas/auto.html?url=fpa-world-4-part-1.swf",
+      "name": "Fancy Pants Adventure 4 Part 1",
+      "catalogKey": "fancy4--2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "fancy3",
+      "image": "appicon/fancy3.png",
+      "src": "apps/papas/auto.html?url=593275_FPAWorld3.swf",
+      "name": "Fancy Pants Adventure 3",
+      "catalogKey": "fancy3",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "fancy2",
+      "image": "appicon/fancy2.png",
+      "src": "apps/papas/auto.html?url=Fancy-Pants-Adventure-2.swf",
+      "name": "Fancy Pants Adventure 2",
+      "catalogKey": "fancy2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "fancy1",
+      "image": "appicon/fancy1.png",
+      "src": "apps/papas/auto.html?url=fancy-pants-adventur-301.swf",
+      "name": "Fancy Pants Adventure",
+      "catalogKey": "fancy1",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "rayman",
+      "image": "appicon/rayman.png",
+      "src": "apps/emulatorjs/auto.html#jaguar/Rayman%20(World).zip",
+      "name": "Rayman",
+      "catalogKey": "rayman",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "gladihoppers",
+      "image": "appicon/gladihopper.png",
+      "src": "apps/gladihoppers/",
+      "name": "Gladihoppers",
+      "catalogKey": "gladihoppers",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "pokepath",
+      "image": "appicon/pokepath.webp",
+      "src": "apps/pokepath/",
+      "name": "PokePath TD",
+      "catalogKey": "pokepath",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "minecraft-pocket",
+      "image": "appicon/minecraft-pocket.png",
+      "src": "apps/minecraft/pocket/",
+      "name": "Minecraft Pocket Edition",
+      "catalogKey": "minecraft-pocket",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "fortzone",
+      "image": "appicon/fortzone.png",
+      "src": "apps/fortzones/?=farted",
+      "name": "Fortzone",
+      "catalogKey": "fortzone",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "ironlung",
+      "image": "appicon/iron-lung.png",
+      "src": "apps/iron-lung/",
+      "name": "Iron Lung",
+      "catalogKey": "ironlung",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "adofai",
+      "image": "appicon/adofai.png",
+      "src": "apps/adofai/",
+      "name": "A Dance of Fire and Ice",
+      "catalogKey": "adofai",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "bowmasters",
+      "image": "appicon/bowmasters.png",
+      "src": "apps/the-bowmasters/",
+      "name": "Bow Masters",
+      "catalogKey": "bowmasters",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "postal",
+      "image": "appicon/postal.png",
+      "src": "apps/postal/?fix-loading",
+      "name": "Postal",
+      "catalogKey": "postal",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "NASCAR_Thunder_2004",
+      "image": "appicon/NASCAR_Thunder_2004.png",
+      "src": "apps/emulatorjs/auto.html#psx/NASCAR%20Thunder%202004.bin",
+      "name": "NASCAR Thunder 2004",
+      "catalogKey": "NASCAR_Thunder_2004",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "escape-road-2",
+      "image": "appicon/escape-road-2.png",
+      "src": "apps/escape-road_2/",
+      "name": "Escape Road 2",
+      "catalogKey": "escape-road-2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "escape-road",
+      "image": "appicon/escape-road.png",
+      "src": "apps/escape-road/",
+      "name": "Escape Road",
+      "catalogKey": "escape-road",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "superhot",
+      "image": "appicon/superhot.jpeg",
+      "src": "apps/superhot/",
+      "name": "Superhot",
+      "catalogKey": "superhot",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "angrybirdsspacehd",
+      "image": "appicon/Angry_Birds_Space.webp",
+      "src": "apps/papas/auto.html?url=9v0mpNE1tWMdOM.swf",
+      "name": "Angry Birds Space HD",
+      "catalogKey": "angrybirdsspacehd",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "angrybirdschrome",
+      "image": "appicon/angrybirdschrome.jpg",
+      "src": "apps/angrybird-chrome/",
+      "name": "Angry Birds Chrome",
+      "catalogKey": "angrybirdschrome",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "paperio2",
+      "image": "appicon/paperio2.png",
+      "src": "apps/paperio2/",
+      "name": "Paper.io 2",
+      "catalogKey": "paperio2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "rocketgoal",
+      "image": "appicon/rocketgoal.jpg",
+      "src": "apps/rocketgoal/",
+      "name": "Rocket Goal",
+      "catalogKey": "rocketgoal",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "tomodachi",
+      "image": "appicon/tomodachi.png",
+      "src": "apps/emulatorjs/tomodachi.html",
+      "name": "Tomodachi Collection",
+      "catalogKey": "tomodachi",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "needy-streamer-overload",
+      "image": "appicon/needy-streamer-overload.png",
+      "src": "apps/needy-streamer-overload/",
+      "name": "Needy Streamer Overload",
+      "catalogKey": "needy-streamer-overload",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "thereisnogame",
+      "image": "appicon/there-is-no-game.png",
+      "src": "apps/there-is-no-game/",
+      "name": "There Is No Game",
+      "catalogKey": "thereisnogame",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "cyberbots",
+      "image": "appicon/cyberbots.png",
+      "src": "apps/emulatorjs/cybots.html",
+      "name": "Cyberbots: Fullmetal Madness",
+      "catalogKey": "cyberbots",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "awesometanks2",
+      "image": "appicon/awesometanks2.png",
+      "src": "apps/papas/auto.html?url=599993_dingo.swf",
+      "name": "Awesome Tanks 2",
+      "catalogKey": "awesometanks2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "awesometanks",
+      "image": "appicon/awesometanks.png",
+      "src": "apps/papas/auto.html?url=587840_awesomeTanks.swf",
+      "name": "Awesome Tanks",
+      "catalogKey": "awesometanks",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "tag",
+      "image": "appicon/tag.png",
+      "src": "apps/tag",
+      "name": "TAG",
+      "catalogKey": "tag",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "RagdollHit",
+      "image": "appicon/RagdollHit.png",
+      "src": "apps/RagdollHit",
+      "name": "Ragdoll Hit",
+      "catalogKey": "RagdollHit",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "RagdollArchers",
+      "image": "appicon/RagdollArchers.png",
+      "src": "apps/RagdollArchers",
+      "name": "Ragdoll Archers",
+      "catalogKey": "RagdollArchers",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "bss",
+      "image": "appicon/bss.webp",
+      "src": "apps/bss",
+      "name": "Bee Swarm Simulator",
+      "catalogKey": "bss",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "btts2",
+      "image": "appicon/btts2.png",
+      "src": "apps/btts2",
+      "name": "Big Tower Tiny Square 2",
+      "catalogKey": "btts2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "terraria",
+      "image": "appicon/terraria.png",
+      "src": "apps/terraria",
+      "offline": "offline/terraria.html",
+      "cost": "5",
+      "name": "Terraria",
+      "catalogKey": "terraria",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "ARSONATE",
+      "image": "appicon/ARSONATE.png",
+      "src": "apps/ARSONATE",
+      "name": "ARSONATE",
+      "catalogKey": "ARSONATE",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "rinkruins",
+      "image": "appicon/RinkRuins.png",
+      "src": "apps/RinkRuins",
+      "name": "Rink Ruins",
+      "catalogKey": "rinkruins",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "quake",
+      "image": "appicon/Quake.png",
+      "src": "apps/oregon/Quake.html",
+      "name": "Quake",
+      "catalogKey": "quake",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "stick-war-legacy",
+      "image": "appicon/stick-war-legacy.png",
+      "src": "apps/stick-war-legacy/",
+      "name": "Stick War: Legacy",
+      "catalogKey": "stick-war-legacy",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "peggle",
+      "image": "appicon/peggle.png",
+      "src": "apps/peggle/index.html?url=peggle.swf",
+      "name": "Peggle",
+      "catalogKey": "peggle",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "poorbunny",
+      "image": "appicon/PoorBunny.png",
+      "src": "apps/PoorBunny",
+      "name": "Poor Bunny!",
+      "catalogKey": "poorbunny",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "snow-rider-3d",
+      "image": "appicon/snow-rider-3d.png",
+      "src": "apps/snow-rider-3d",
+      "name": "Snow Rider 3D",
+      "catalogKey": "snow-rider-3d",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "streetfighter3rdstrike",
+      "image": "appicon/street3rd.jpg",
+      "src": "apps/emulatorjs/street.html",
+      "name": "Street Fighter III: Third Strike",
+      "catalogKey": "streetfighter3rdstrike",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "bit-planes",
+      "image": "appicon/bit-planes.png",
+      "src": "apps/bit-planes/?fixed",
+      "name": "Bit Planes",
+      "catalogKey": "bit-planes",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "Evolution",
+      "image": "appicon/Evolution.png",
+      "src": "apps/Evolution",
+      "name": "Evolution",
+      "catalogKey": "Evolution",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "lookouts",
+      "image": "appicon/lookouts.png",
+      "src": "apps/lookouts",
+      "name": "Lookouts",
+      "catalogKey": "lookouts",
       "license": "UNVERIFIED",
       "hosting": "external-source-pending-review"
     },
     {
       "id": "monkey-mart",
-      "title": "Monkey Mart",
-      "description": "A casual shop-management game.",
-      "category": "Simulation",
-      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/monkey-mart.png",
-      "launchUrl": "https://cdn.startmyeducation.net/apps/MonkeyMart-fixed",
-      "sourceUrl": "https://startmyeducation.net/",
+      "image": "appicon/monkey-mart.png",
+      "src": "apps/MonkeyMart-fixed",
+      "name": "Monkey Mart",
+      "catalogKey": "monkey-mart",
       "license": "UNVERIFIED",
       "hosting": "external-source-pending-review"
     },
     {
-      "id": "fireboy-watergirl-1",
-      "title": "Fireboy and Watergirl",
-      "description": "A cooperative puzzle-platform game.",
-      "category": "Puzzle & Learning",
-      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/firewater/1.png",
-      "launchUrl": "https://cdn.startmyeducation.net/apps/firewater/1",
-      "sourceUrl": "https://startmyeducation.net/",
+      "id": "FootballLegends",
+      "image": "appicon/football-legends.webp",
+      "src": "apps/FootballLegends",
+      "name": "Football Legends",
+      "catalogKey": "FootballLegends",
       "license": "UNVERIFIED",
       "hosting": "external-source-pending-review"
     },
     {
-      "id": "fireboy-watergirl-2",
-      "title": "Fireboy and Watergirl 2",
-      "description": "A cooperative puzzle-platform game.",
-      "category": "Puzzle & Learning",
-      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/firewater/2.png",
-      "launchUrl": "https://cdn.startmyeducation.net/apps/firewater/2",
-      "sourceUrl": "https://startmyeducation.net/",
+      "id": "wrestlebros",
+      "image": "appicon/wrestlebros.jpg",
+      "src": "apps/wrestlebros",
+      "name": "Wrestle Bros",
+      "catalogKey": "wrestlebros",
       "license": "UNVERIFIED",
       "hosting": "external-source-pending-review"
     },
     {
-      "id": "fireboy-watergirl-3",
-      "title": "Fireboy and Watergirl 3",
-      "description": "A cooperative puzzle-platform game.",
-      "category": "Puzzle & Learning",
-      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/firewater/3.png",
-      "launchUrl": "https://cdn.startmyeducation.net/apps/firewater/3",
-      "sourceUrl": "https://startmyeducation.net/",
+      "id": "minesweeper-plus",
+      "image": "appicon/minesweeper-plus.png",
+      "src": "apps/minesweeper-plus",
+      "name": "Minesweeper Plus",
+      "catalogKey": "minesweeper-plus",
       "license": "UNVERIFIED",
       "hosting": "external-source-pending-review"
     },
     {
-      "id": "fireboy-watergirl-4",
-      "title": "Fireboy and Watergirl 4",
-      "description": "A cooperative puzzle-platform game.",
-      "category": "Puzzle & Learning",
-      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/firewater/4.jpg",
-      "launchUrl": "https://cdn.startmyeducation.net/apps/firewater/4",
-      "sourceUrl": "https://startmyeducation.net/",
+      "id": "stickman-hook",
+      "image": "appicon/stickman-hook.png",
+      "src": "apps/stickman-hook",
+      "name": "Stickman Hook",
+      "catalogKey": "stickman-hook",
       "license": "UNVERIFIED",
       "hosting": "external-source-pending-review"
     },
     {
-      "id": "cookie-clicker",
-      "title": "Cookie Clicker",
-      "description": "A casual incremental game.",
-      "category": "Casual",
-      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/cookieclicker.png",
-      "launchUrl": "https://cdn.startmyeducation.net/apps/cookieclicker",
-      "sourceUrl": "https://startmyeducation.net/",
+      "id": "doom",
+      "image": "appicon/doom.webp",
+      "src": "apps/doom",
+      "name": "Doom",
+      "catalogKey": "doom",
       "license": "UNVERIFIED",
       "hosting": "external-source-pending-review"
     },
     {
-      "id": "click-the-wawas",
-      "title": "Click the Wawas",
-      "description": "A casual clicking game.",
-      "category": "Casual",
-      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/click-the-wawas.png",
-      "launchUrl": "https://cdn.startmyeducation.net/apps/click-the-wawas/click-the-wawas.html",
-      "sourceUrl": "https://startmyeducation.net/",
+      "id": "doom2",
+      "image": "appicon/doom2.webp",
+      "src": "apps/doom2",
+      "name": "Doom 2",
+      "catalogKey": "doom2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "soccerbros",
+      "image": "appicon/soccer-bros.jpeg",
+      "src": "apps/soccer-bros",
+      "name": "Soccer Bros",
+      "catalogKey": "soccerbros",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "happywheels",
+      "image": "appicon/happywheels.png",
+      "src": "apps/openWheels",
+      "name": "Happy Wheels",
+      "catalogKey": "happywheels",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "celeste",
+      "image": "appicon/celeste-new.png",
+      "src": "apps/celeste",
+      "name": "Celeste",
+      "catalogKey": "celeste",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "celeste-pico",
+      "image": "appicon/celeste-pico.png",
+      "src": "apps/jsdelivr/Celeste%20PICO.html",
+      "name": "Celeste PICO",
+      "catalogKey": "celeste-pico",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "oneshot",
+      "image": "appicon/oneshot.jpg",
+      "src": "apps/oneshotthing",
+      "name": "oneshot",
+      "catalogKey": "oneshot",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "baseballbros",
+      "image": "appicon/baseballbros.png",
+      "src": "apps/baseballbros",
+      "name": "Baseball Bros",
+      "catalogKey": "baseballbros",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "burger",
+      "image": "appicon/burger.png",
+      "src": "apps/burger",
+      "name": "Burger and Frights",
+      "catalogKey": "burger",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "btts",
+      "image": "appicon/btts.png",
+      "src": "apps/btts",
+      "name": "Big Tower Tiny Square",
+      "catalogKey": "btts",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "overit",
+      "image": "https://cdn.jsdelivr.net/gh/gn-math/covers@main/557.png",
+      "src": "apps/jsdelivr/overit.html",
+      "name": "Getting Over It with Bennett Foddy",
+      "catalogKey": "overit",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "baldisbasicsplus",
+      "image": "https://cdn.jsdelivr.net/gh/gn-math/covers@main/467.png",
+      "src": "apps/jsdelivr/Baldi's%20Basics%20Plus.html",
+      "name": "Baldi's Basics Plus",
+      "catalogKey": "baldisbasicsplus",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "baldiremastered",
+      "image": "https://cdn.jsdelivr.net/gh/gn-math/covers@main/466.png",
+      "src": "apps/jsdelivr/Baldis-Basics-Classic-Remastered.html",
+      "name": "Baldi's Basics Classic Remastered",
+      "note": "im lazy to download some games so for now on starting here ill just add things from the web-port repository",
+      "catalogKey": "baldiremastered",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "cheesechompers3d",
+      "image": "appicon/cheesechompers3d.jpg",
+      "src": "apps/cheesechompers3d",
+      "name": "Cheese Chompers 3D",
+      "catalogKey": "cheesechompers3d",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "firewater",
+      "image": "appicon/firewater/1.png",
+      "src": "apps/firewater/1",
+      "name": "Fireboy and Watergirl",
+      "catalogKey": "firewater",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "firewater",
+      "image": "appicon/firewater/2.png",
+      "src": "apps/firewater/2",
+      "name": "Fireboy and Watergirl 2",
+      "catalogKey": "firewater--2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "firewater",
+      "image": "appicon/firewater/3.png",
+      "src": "apps/firewater/3",
+      "name": "Fireboy and Watergirl 3",
+      "catalogKey": "firewater--3",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "firewater",
+      "image": "appicon/firewater/4.jpg",
+      "src": "apps/firewater/4",
+      "name": "Fireboy and Watergirl 4",
+      "catalogKey": "firewater--4",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "bitlife",
+      "image": "appicon/bitlife.png",
+      "src": "apps/bitlife/",
+      "name": "BitLife",
+      "catalogKey": "bitlife",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "4colors",
+      "image": "appicon/4colors.webp",
+      "src": "apps/4colors/",
+      "name": "4 Colors",
+      "catalogKey": "4colors",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "gachaclub",
+      "image": "appicon/gachaclub.png",
+      "src": "apps/papas/auto.html?url=gacha_clubPC.swf",
+      "name": "Gacha Club",
+      "catalogKey": "gachaclub",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "ovo",
+      "image": "appicon/ovo/1.png",
+      "src": "apps/ovo/",
+      "name": "OvO",
+      "catalogKey": "ovo",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "ovo2",
+      "image": "appicon/ovo/2.png",
+      "src": "apps/ovo2/",
+      "name": "OvO 2",
+      "catalogKey": "ovo2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "ovo3",
+      "image": "appicon/ovo/3.png",
+      "src": "apps/ovo3/",
+      "name": "OvO 3",
+      "catalogKey": "ovo3",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "basketballbros",
+      "image": "appicon/basketbros.png",
+      "src": "apps/basketbros/",
+      "name": "Basketball Bros",
+      "catalogKey": "basketballbros",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "footballbros",
+      "image": "appicon/footballbros.png",
+      "src": "apps/footballbros/",
+      "name": "Football Bros",
+      "catalogKey": "footballbros",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "brotato",
+      "image": "appicon/brotato.jpg",
+      "src": "apps/BrotatoWeb/",
+      "name": "Brotato",
+      "catalogKey": "brotato",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "pvz",
+      "image": "appicon/pvz.png",
+      "src": "apps/pvz/game/iframe.html",
+      "name": "Plants vs Zombies",
+      "catalogKey": "pvz",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "pvzg",
+      "image": "appicon/pvzg.webp",
+      "src": "apps/pvzge_web/docs/",
+      "name": "Plants vs Zombies Gardenless",
+      "catalogKey": "pvzg",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "smash1",
+      "image": "appicon/smash1.jpg",
+      "src": "apps/papas/auto.html?url=../smash/SuperSmash",
+      "name": "Super Smash Flash",
+      "catalogKey": "smash1",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "st2d",
+      "image": "appicon/st2d.jpg",
+      "src": "apps/ST2D-Web",
+      "name": "Slendytubbies 2D",
+      "catalogKey": "st2d",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "run",
+      "image": "appicon/run/Run1.png",
+      "src": "apps/papas/auto.html?url=../run/Run1.swf",
+      "name": "Run 1",
+      "catalogKey": "run",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "run2",
+      "image": "appicon/run/Run2.png",
+      "src": "apps/papas/auto.html?url=../run/Run2.swf",
+      "name": "Run 2",
+      "catalogKey": "run2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "run3",
+      "image": "appicon/run/Run3.png",
+      "src": "apps/run/Run3/",
+      "name": "Run 3",
+      "catalogKey": "run3",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "basketball-legends-2020",
+      "image": "appicon/basketball-legends-2020_1x1-cover.png",
+      "src": "apps/Basketball-Legends-2020/",
+      "name": "Basketball Legends 2020",
+      "catalogKey": "basketball-legends-2020",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "hockey-legends",
+      "image": "appicon/hockey-legands.jpg",
+      "src": "apps/papas/auto.html?url=hockeylegands.swf",
+      "name": "Hockey Legends",
+      "catalogKey": "hockey-legends",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "class09",
+      "image": "appicon/class09.png",
+      "src": "apps/class-of-09/",
+      "name": "Class of 09",
+      "catalogKey": "class09",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "class09reup",
+      "image": "appicon/re-up.png",
+      "src": "apps/co09wp/",
+      "name": "Class of 09 Re-Up",
+      "catalogKey": "class09reup",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "class09flipside",
+      "image": "appicon/flipside.png",
+      "src": "apps/co09fs/",
+      "name": "Class of 09 Flipside",
+      "catalogKey": "class09flipside",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "slenditubbies",
+      "image": "appicon/st2.png",
+      "src": "apps/st2/",
+      "name": "Slenditubbies II",
+      "catalogKey": "slenditubbies",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "jellytruck",
+      "image": "appicon/jellytruck.png",
+      "src": "apps/jellytruck/",
+      "name": "Jelly Truck",
+      "catalogKey": "jellytruck",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "hobo",
+      "image": "appicon/hobo/1.png",
+      "src": "apps/papas/auto.html?url=../hobo/hobo1.swf",
+      "name": "Hobo",
+      "catalogKey": "hobo",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "hobo2",
+      "image": "appicon/hobo/2.png",
+      "src": "apps/papas/auto.html?url=../hobo/hobo2.swf",
+      "name": "Hobo 2",
+      "catalogKey": "hobo2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "hobo3",
+      "image": "appicon/hobo/3.png",
+      "src": "apps/papas/auto.html?url=../hobo/hobo3.swf",
+      "name": "Hobo 3",
+      "catalogKey": "hobo3",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "hobo4",
+      "image": "appicon/hobo/4.png",
+      "src": "apps/papas/auto.html?url=../hobo/hobo4.swf",
+      "name": "Hobo 4",
+      "catalogKey": "hobo4",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "hobo5",
+      "image": "appicon/hobo/5.png",
+      "src": "apps/papas/auto.html?url=../hobo/hobo5.swf",
+      "name": "Hobo 5",
+      "catalogKey": "hobo5",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "hobo6",
+      "image": "appicon/hobo/6.png",
+      "src": "apps/papas/auto.html?url=../hobo/hobo6.swf",
+      "name": "Hobo 6",
+      "catalogKey": "hobo6",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "hobo7",
+      "image": "appicon/hobo/7.png",
+      "src": "apps/papas/auto.html?url=../hobo/hobo7.swf",
+      "name": "Hobo 7",
+      "catalogKey": "hobo7",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "halflife",
+      "image": "appicon/half-life.png",
+      "src": "apps/half-life/",
+      "name": "Half Life",
+      "catalogKey": "halflife",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "drivemad",
+      "image": "appicon/drivemad.png",
+      "src": "apps/drivemad/",
+      "name": "Drive Mad",
+      "catalogKey": "drivemad",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "balatro",
+      "image": "appicon/balatro.png",
+      "src": "apps/balatro/",
+      "name": "Balatro",
+      "offline": "offline/balatro_offline.html",
+      "cost": "5",
+      "catalogKey": "balatro",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "doodle-jump",
+      "image": "appicon/doodle-jump.png",
+      "src": "apps/doodle-jump/",
+      "name": "Doodle Jump",
+      "catalogKey": "doodle-jump",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "yandere",
+      "image": "appicon/yandere.png",
+      "src": "apps/YandereSim/",
+      "name": "Yandere Simulator",
+      "catalogKey": "yandere",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "purrgatory",
+      "image": "appicon/purrgatory.png",
+      "src": "apps/purrgatory/",
+      "name": "purrgatory",
+      "catalogKey": "purrgatory",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "sansfight",
+      "image": "appicon/sans.jpg",
+      "src": "apps/sans-fight/",
+      "name": "Sans Fight Simulator",
+      "catalogKey": "sansfight",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "duck",
+      "image": "appicon/duck/d1.png",
+      "src": "apps/papas/auto.html?url=../duck/d1.swf",
+      "name": "Duck Life",
+      "catalogKey": "duck",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "duck2",
+      "image": "appicon/duck/d2.png",
+      "src": "apps/papas/auto.html?url=../duck/d2.swf",
+      "name": "Duck Life 2",
+      "catalogKey": "duck2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "duck3",
+      "image": "appicon/duck/d3.png",
+      "src": "apps/papas/auto.html?url=../duck/d3.swf",
+      "name": "Duck Life 3",
+      "catalogKey": "duck3",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "duck4",
+      "image": "appicon/duck/d4.png",
+      "src": "apps/papas/auto.html?url=../duck/d4.swf",
+      "name": "Duck Life 4",
+      "catalogKey": "duck4",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "duck5",
+      "image": "appicon/duck/d5.png",
+      "src": "apps/papas/auto.html?url=../duck/d5.swf",
+      "name": "Duck Life 5",
+      "catalogKey": "duck5",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "ngon",
+      "image": "appicon/n-gon.png",
+      "src": "apps/n-gon/",
+      "name": "n-gon",
+      "catalogKey": "ngon",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "bloon1",
+      "image": "appicon/bloon/1.png",
+      "src": "apps/papas/auto.html?url=../bloon/bloonstd.swf",
+      "name": "Bloons TD",
+      "catalogKey": "bloon1",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "bloon2",
+      "image": "appicon/bloon/2.png",
+      "src": "apps/papas/auto.html?url=../bloon/bloonstd2.swf",
+      "name": "Bloons TD 2",
+      "catalogKey": "bloon2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "bloon3",
+      "image": "appicon/bloon/3.png",
+      "src": "apps/papas/auto.html?url=../bloon/bloonstd3.swf",
+      "name": "Bloons TD 3",
+      "catalogKey": "bloon3",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "bloon4",
+      "image": "appicon/bloon/4.png",
+      "src": "apps/papas/auto.html?url=../bloon/bloonstd4.swf",
+      "name": "Bloons TD 4",
+      "catalogKey": "bloon4",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "bloon5",
+      "image": "appicon/bloon/5.png",
+      "src": "apps/papas/auto.html?url=../bloon/bloonstd5.swf",
+      "name": "Bloons TD 5",
+      "catalogKey": "bloon5",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "the-catmeme-timeline",
+      "image": "appicon/the-catmeme-timeline.png",
+      "src": "apps/the-catmeme-timeline/",
+      "name": "The Catmeme Timeline",
+      "catalogKey": "the-catmeme-timeline",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "jacksmith",
+      "image": "appicon/jacksmith.jpg",
+      "src": "apps/papas/auto.html?url=jacksmith.swf",
+      "name": "Jacksmith",
+      "catalogKey": "jacksmith",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "riddle1",
+      "image": "appicon/riddle/1.jpg",
+      "src": "apps/papas/auto.html?url=../riddle/riddleschool.swf",
+      "name": "Riddle School",
+      "catalogKey": "riddle1",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "riddle2",
+      "image": "appicon/riddle/2.png",
+      "src": "apps/papas/auto.html?url=../riddle/riddleschool2.swf",
+      "name": "Riddle School 2",
+      "catalogKey": "riddle2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "riddle3",
+      "image": "appicon/riddle/3.jpg",
+      "src": "apps/papas/auto.html?url=../riddle/riddleschool3.swf",
+      "name": "Riddle School 3",
+      "catalogKey": "riddle3",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "riddle4",
+      "image": "appicon/riddle/4.jpg",
+      "src": "apps/papas/auto.html?url=../riddle/riddleschool4.swf",
+      "name": "Riddle School 4",
+      "catalogKey": "riddle4",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "riddle5",
+      "image": "appicon/riddle/5.jpg",
+      "src": "apps/papas/auto.html?url=../riddle/riddleschool5.swf",
+      "name": "Riddle School 5",
+      "catalogKey": "riddle5",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "riddletransfer1",
+      "image": "appicon/riddle/t.jpg",
+      "src": "apps/papas/auto.html?url=../riddle/riddletransfer.swf",
+      "name": "Riddle Transfer",
+      "catalogKey": "riddletransfer1",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "riddletransfer2",
+      "image": "appicon/riddle/t2.jpg",
+      "src": "apps/papas/auto.html?url=../riddle/riddletransfer2.swf",
+      "name": "Riddle Transfer 2",
+      "catalogKey": "riddletransfer2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "neighborangry",
+      "image": "appicon/angryneighbor.webp",
+      "src": "apps/Angry-Neighbor/",
+      "name": "Angry Neighbor",
+      "catalogKey": "neighborangry",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "sandboxels",
+      "image": "appicon/boxels.png",
+      "src": "apps/sandboxels/",
+      "name": "Sandboxels",
+      "catalogKey": "sandboxels",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "sushicat",
+      "image": "appicon/sushi.jpg",
+      "src": "apps/papas/Sushi-Cat.html",
+      "name": "Sushi Cat",
+      "catalogKey": "sushicat",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "gdlite",
+      "image": "appicon/gdlite.png",
+      "src": "apps/gdlite/",
+      "name": "Geometry Dash Lite",
+      "catalogKey": "gdlite",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "marioluigi",
+      "image": "appicon/mvl.png",
+      "src": "apps/MarioVsLuigi-WebGL/",
+      "name": "Mario Vs. Luigi",
+      "catalogKey": "marioluigi",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "advancewars",
+      "image": "appicon/Advance_Wars_Coverart.jpg",
+      "src": "apps/gba-games/launcher.html#advancewars",
+      "name": "Advance Wars",
+      "catalogKey": "advancewars",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "advancewars2",
+      "image": "appicon/Aw2box.jpg",
+      "src": "apps/gba-games/launcher.html#advancewars2",
+      "name": "Advance Wars 2",
+      "catalogKey": "advancewars2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "aladdin",
+      "image": "appicon/aladdin.jpg",
+      "src": "apps/gba-games/launcher.html#aladdin",
+      "name": "Aladdin",
+      "catalogKey": "aladdin",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "alienhominid",
+      "image": "appicon/alienhominid.jpg",
+      "src": "apps/gba-games/launcher.html#alienhominid",
+      "name": "Alien Hominid",
+      "catalogKey": "alienhominid",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "bomberman_max2blue",
+      "image": "appicon/bomberman_max2blue.jpg",
+      "src": "apps/gba-games/launcher.html#bomberman_max2blue",
+      "name": "Bomberman Max 2 - Blue Advance",
+      "catalogKey": "bomberman_max2blue",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "bomberman_tournament",
+      "image": "appicon/bomberman_tournament.jpg",
+      "src": "apps/gba-games/launcher.html#bomberman_tournament",
+      "name": "Bomberman Tournament",
+      "catalogKey": "bomberman_tournament",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "bubblebobble",
+      "image": "appicon/bubblebobble.jpg",
+      "src": "apps/gba-games/launcher.html#bubblebobble",
+      "name": "Bubble Bobble: Old and New",
+      "catalogKey": "bubblebobble",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "crash_bandicoot_Purple_riptos_rampage",
+      "image": "appicon/crash_bandicoot_Purple_riptos_rampage.jpg",
+      "src": "apps/gba-games/launcher.html#crash_bandicoot_Purple_riptos_rampage",
+      "name": "Crash Bandicoot - Purple Riptos Rampage",
+      "catalogKey": "crash_bandicoot_Purple_riptos_rampage",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "crash_bandicoot_huge_adventure",
+      "image": "appicon/crash_bandicoot_huge_adventure.png",
+      "src": "apps/gba-games/launcher.html#crash_bandicoot_huge_adventure",
+      "name": "Crash Bandicoot - The Huge Adventure",
+      "catalogKey": "crash_bandicoot_huge_adventure",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "crash_bandicoot_2",
+      "image": "appicon/crash_bandicoot_2.png",
+      "src": "apps/gba-games/launcher.html#crash_bandicoot_2",
+      "name": "Crash Bandicoot 2 - N-Traced",
+      "catalogKey": "crash_bandicoot_2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "digimon_racing",
+      "image": "appicon/digimon_racing.png",
+      "src": "apps/gba-games/launcher.html#digimon_racing",
+      "name": "Digimon Racing",
+      "catalogKey": "digimon_racing",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "donkey_kong_king",
+      "image": "appicon/donkey_kong_king.jpg",
+      "src": "apps/gba-games/launcher.html#donkey_kong_king",
+      "name": "Donkey Kong - King of Swing",
+      "catalogKey": "donkey_kong_king",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "donkey_kong_country",
+      "image": "appicon/donkey_kong_country.jpg",
+      "src": "apps/gba-games/launcher.html#donkey_kong_country",
+      "name": "Donkey Kong Country",
+      "catalogKey": "donkey_kong_country",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "ff1and2",
+      "image": "appicon/ff1and2.jpg",
+      "src": "apps/gba-games/launcher.html#ff1and2",
+      "name": "Final Fantasy 1 & 2 Advance",
+      "catalogKey": "ff1and2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "ff4S",
+      "image": "appicon/ff4S.jpg",
+      "src": "apps/gba-games/launcher.html#ff4S",
+      "name": "Final Fantasy IV Advance (Sound Restoration Mod)",
+      "catalogKey": "ff4S",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "ff6",
+      "image": "appicon/ff6.webp",
+      "src": "apps/gba-games/launcher.html#ff6",
+      "name": "Final Fantasy VI Advance",
+      "catalogKey": "ff6",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "mariokart",
+      "image": "appicon/mariokart.webp",
+      "src": "apps/gba-games/launcher.html#mariokart",
+      "name": "Mario Kart: Super Circuit",
+      "catalogKey": "mariokart",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "pokemonemerald",
+      "image": "appicon/peme.webp",
+      "src": "apps/gba-games/launcher.html#pokemonemerald",
+      "name": "Pokemon Emerald",
+      "catalogKey": "pokemonemerald",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "pokemonred",
+      "image": "appicon/pred.webp",
+      "src": "apps/gba-games/launcher.html#pokemonred",
+      "name": "Pokemon Fire Red",
+      "catalogKey": "pokemonred",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "sonic_advance",
+      "image": "appicon/sonic_advance.jpg",
+      "src": "apps/gba-games/launcher.html#sonic_advance",
+      "name": "Sonic Advance",
+      "catalogKey": "sonic_advance",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "sonic_advance2",
+      "image": "appicon/sonic_advance2.webp",
+      "src": "apps/gba-games/launcher.html#sonic_advance2",
+      "name": "Sonic Advance 2",
+      "catalogKey": "sonic_advance2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "zelda_past",
+      "image": "appicon/zelda_past.jpg",
+      "src": "apps/gba-games/launcher.html#zelda_past",
+      "name": "The Legend of Zelda: A Link to the Past",
+      "catalogKey": "zelda_past",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "zelda_minish",
+      "image": "appicon/zelda_minish.png",
+      "src": "apps/gba-games/launcher.html#zelda_minish",
+      "name": "The Legend of Zelda: The Minish Cap",
+      "catalogKey": "zelda_minish",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "sonic3air",
+      "image": "appicon/sonicair.png",
+      "src": "apps/sonic3air/",
+      "name": "Sonic 3 A.I.R",
+      "catalogKey": "sonic3air",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "angrybird",
+      "image": "appicon/angrybird.png",
+      "src": "apps/angrybird/",
+      "name": "Angry Birds",
+      "catalogKey": "angrybird",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "snoot",
+      "image": "appicon/snoot.jpg",
+      "src": "apps/snoot/",
+      "name": "Snoot Game",
+      "catalogKey": "snoot",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "moto3",
+      "image": "appicon/moto3.png",
+      "src": "apps/moto-x3m-3/",
+      "name": "Moto X3M 3",
+      "catalogKey": "moto3",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "moto2",
+      "image": "appicon/moto2.png",
+      "src": "apps/moto-x3m-2/",
+      "name": "Moto X3M 2",
+      "catalogKey": "moto2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "moto",
+      "image": "appicon/moto.png",
+      "src": "apps/moto-x3m/",
+      "name": "Moto X3M",
+      "catalogKey": "moto",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "hotline-miami",
+      "image": "appicon/miami.png",
+      "src": "apps/hotline-miami/",
+      "name": "Hotline Miami",
+      "catalogKey": "hotline-miami",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "polytrack",
+      "image": "appicon/poly-track.png",
+      "src": "apps/polytrack/",
+      "name": "Polytrack",
+      "catalogKey": "polytrack",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "tattletail",
+      "image": "appicon/tattletail.jpg",
+      "src": "apps/tattletail/",
+      "name": "Tattletail",
+      "offline": "offline/tattletail-port.html",
+      "cost": "0",
+      "catalogKey": "tattletail",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "papa1",
+      "image": "appicon/papa/218.png",
+      "src": "apps/papas/Papa's%20Bakeria.html",
+      "name": "Papa's Bakeria",
+      "catalogKey": "papa1",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "papa2",
+      "image": "appicon/papa/219.png",
+      "src": "apps/papas/Papa's%20Burgeria.html",
+      "name": "Papa's Burgeria",
+      "catalogKey": "papa2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "papa3",
+      "image": "appicon/papa/220.png",
+      "src": "apps/papas/Papa's%20Cheeseria.html",
+      "name": "Papa's Cheeseria",
+      "catalogKey": "papa3",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "papa4",
+      "image": "appicon/papa/221.png",
+      "src": "apps/papas/Papa's%20Cupcakeria.html",
+      "name": "Papa's Cupcakeria",
+      "catalogKey": "papa4",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "papa5",
+      "image": "appicon/papa/222.png",
+      "src": "apps/papas/Papa's%20Donuteria.html",
+      "name": "Papa's Donuteria",
+      "catalogKey": "papa5",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "papa6",
+      "image": "appicon/papa/223.png",
+      "src": "apps/papas/Papa's%20Freezeria.html",
+      "name": "Papa's Freezeria",
+      "catalogKey": "papa6",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "papa7",
+      "image": "appicon/papa/224.png",
+      "src": "apps/papas/Papa's%20Hot%20Doggeria.html",
+      "name": "Papa's Hot Doggeria",
+      "catalogKey": "papa7",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "papa8",
+      "image": "appicon/papa/225.png",
+      "src": "apps/papas/Papa's%20Pancakeria.html",
+      "name": "Papa's Pancakeria",
+      "catalogKey": "papa8",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "papa9",
+      "image": "appicon/papa/226.png",
+      "src": "apps/papas/Papa's%20Pastaria.html",
+      "name": "Papa's Pastaria",
+      "catalogKey": "papa9",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "papa10",
+      "image": "appicon/papa/227.png",
+      "src": "apps/papas/Papa's%20Pizeria.html",
+      "name": "Papa's Pizzeria",
+      "catalogKey": "papa10",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "papa11",
+      "image": "appicon/papa/228.png",
+      "src": "apps/papas/Papa's%20Scooperia.html",
+      "name": "Papa's Scooperia",
+      "catalogKey": "papa11",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "papa12",
+      "image": "appicon/papa/229.png",
+      "src": "apps/papas/Papa's%20Sushiria.html",
+      "name": "Papa's Sushiria",
+      "catalogKey": "papa12",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "papa13",
+      "image": "appicon/papa/230.png",
+      "src": "apps/papas/auto.html?url=Papas_Taco_Mia.swf",
+      "name": "Papa's Taco Mia",
+      "catalogKey": "papa13",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "papa14",
+      "image": "appicon/papa/231.png",
+      "src": "apps/papas/Papa's%20Wingeria.html",
+      "name": "Papa's Wingeria",
+      "catalogKey": "papa14",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "sisterlocation",
+      "image": "appicon/sl.jpeg",
+      "src": "apps/sl/",
+      "name": "Sister Location",
+      "catalogKey": "sisterlocation",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "soccer-random",
+      "image": "appicon/soccerrandom.png",
+      "src": "apps/soccer-random/",
+      "name": "Soccer Random",
+      "catalogKey": "soccer-random",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "basket-random",
+      "image": "appicon/basket-random.png",
+      "src": "apps/basket-random/",
+      "name": "Basket Random",
+      "catalogKey": "basket-random",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "volley-random",
+      "image": "appicon/volley-random.png",
+      "src": "apps/volley-random/",
+      "name": "Volley Random",
+      "catalogKey": "volley-random",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "boxing-random",
+      "image": "appicon/boxing-random.jpg",
+      "src": "apps/boxing-random/",
+      "name": "Boxing Random",
+      "catalogKey": "boxing-random",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "bloodmoney",
+      "image": "appicon/bloodmoney.png",
+      "src": "apps/bloodmoney/",
+      "name": "Blood Money",
+      "catalogKey": "bloodmoney",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "buritobison",
+      "image": "appicon/burito.jpg",
+      "src": "apps/BurritoBison/",
+      "name": "Burrito Bison",
+      "catalogKey": "buritobison",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "vex",
+      "image": "appicon/vex.png",
+      "src": "apps/vex/1/",
+      "name": "Vex 1",
+      "catalogKey": "vex",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "vex2",
+      "image": "appicon/vex2.png",
+      "src": "apps/vex/2/",
+      "name": "Vex 2",
+      "catalogKey": "vex2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "vex3",
+      "image": "appicon/vex3.png",
+      "src": "apps/vex/3/",
+      "name": "Vex 3",
+      "catalogKey": "vex3",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "vex3-c",
+      "image": "appicon/vex3-c.png",
+      "src": "apps/vex/3-xmas/",
+      "name": "Vex 3 Christmas",
+      "catalogKey": "vex3-c",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "vex4",
+      "image": "appicon/vex4.png",
+      "src": "apps/vex/4/",
+      "name": "Vex 4",
+      "catalogKey": "vex4",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "vex5",
+      "image": "appicon/vex5.png",
+      "src": "apps/vex/5/",
+      "name": "Vex 5",
+      "catalogKey": "vex5",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "vex6",
+      "image": "appicon/vex6.png",
+      "src": "apps/vex/6/",
+      "name": "Vex 6",
+      "catalogKey": "vex6",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "vex7",
+      "image": "appicon/vex7.png",
+      "src": "apps/vex/7/",
+      "name": "Vex 7",
+      "catalogKey": "vex7",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "vex8",
+      "image": "appicon/vex8.png",
+      "src": "apps/vex/8/",
+      "name": "Vex 8",
+      "catalogKey": "vex8",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "vexchallenges",
+      "image": "appicon/vex-chal.png",
+      "src": "apps/vex/challenges/",
+      "name": "Vex Challenges",
+      "catalogKey": "vexchallenges",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "vexx3m",
+      "image": "appicon/vex-x.png",
+      "src": "apps/vex/x3m/",
+      "name": "Vex x3m",
+      "catalogKey": "vexx3m",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "vexx3m2",
+      "image": "appicon/vex-x2.png",
+      "src": "apps/vex/x3m-2/",
+      "name": "Vex x3m 2",
+      "catalogKey": "vexx3m2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "bindingofisaac",
+      "image": "appicon/bindingofisaac.jpg",
+      "src": "apps/BOIWOTL/",
+      "name": "The Binding of Isaac: Wrath of the Lamb",
+      "catalogKey": "bindingofisaac",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "deadplate",
+      "image": "appicon/deadplate.png",
+      "src": "apps/deadplatefixed1/",
+      "name": "Dead Plate",
+      "catalogKey": "deadplate",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "retrobowlcollege",
+      "image": "appicon/retro-bowl-c.png",
+      "src": "apps/retro-bowl-college/",
+      "name": "Retro Bowl College",
+      "catalogKey": "retrobowlcollege",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "pokemon-white",
+      "image": "appicon/pokemon-white.jpg",
+      "src": "apps/ace_attorney/white.html",
+      "name": "Pokemon White",
+      "catalogKey": "pokemon-white",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "pokemon-black",
+      "image": "appicon/pokemon-black.jpg",
+      "src": "apps/ace_attorney/black.html",
+      "name": "Pokemon Black",
+      "catalogKey": "pokemon-black",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "pacman",
+      "image": "appicon/pacman.png",
+      "src": "apps/pacman/",
+      "name": "Pac-Man",
+      "catalogKey": "pacman",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "10minutestilldawn",
+      "image": "appicon/10minutestilldawn.png",
+      "src": "apps/10minutestilldawn/",
+      "name": "10 Minutes Till Dawn",
+      "catalogKey": "10minutestilldawn",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "Endoparasitic",
+      "image": "appicon/Endoparasitic.png",
+      "src": "apps/endoparasitic/",
+      "name": "Endoparasitic",
+      "catalogKey": "Endoparasitic",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "aceattorney",
+      "image": "appicon/ace_attorney.png",
+      "src": "apps/ace_attorney/",
+      "name": "Ace Attorney",
+      "catalogKey": "aceattorney",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "slender",
+      "image": "appicon/slender.png",
+      "src": "apps/slender/",
+      "name": "Slender The Eight Pages",
+      "catalogKey": "slender",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "deltarune",
+      "image": "appicon/deltarune.png",
+      "src": "apps/deltarune/?snubsfixeddrag",
+      "name": "Deltarune",
+      "catalogKey": "deltarune",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "undertaleyellow",
+      "image": "appicon/undertale_y.png",
+      "src": "apps/undertale-yellow/",
+      "name": "Undertale Yellow",
+      "catalogKey": "undertaleyellow",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "undertale",
+      "image": "appicon/undertale.png",
+      "src": "apps/undertale/play.html",
+      "name": "Undertale",
+      "catalogKey": "undertale",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "webfishing",
+      "image": "appicon/webfishing.jpg",
+      "src": "apps/webfishing",
+      "name": "Webfishing",
+      "catalogKey": "webfishing",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "oregon",
+      "image": "appicon/oregon.jpg",
+      "src": "apps/oregon",
+      "name": "The Oregon Trail",
+      "catalogKey": "oregon",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "buckshot",
+      "image": "appicon/buckshot.jpg",
+      "src": "apps/buckshot-roulette",
+      "name": "Buckshot Roulette",
+      "catalogKey": "buckshot",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "pizzatower",
+      "image": "appicon/pizza.png",
+      "src": "apps/pizza-tower/",
+      "name": "Pizza Tower",
+      "catalogKey": "pizzatower",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "repo",
+      "image": "appicon/repo.png",
+      "src": "apps/repo/",
+      "name": "R.E.P.O",
+      "catalogKey": "repo",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "donottakethiscathome",
+      "image": "appicon/notcat.png",
+      "src": "apps/donottakethiscathome/",
+      "name": "Do NOT Take This Cat Home",
+      "catalogKey": "donottakethiscathome",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "bendy",
+      "image": "appicon/bendy.png",
+      "src": "apps/bendy/",
+      "name": "Bendy and the ink Machine (1/2)",
+      "catalogKey": "bendy",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "bad-parenting",
+      "image": "appicon/bad-parenting.png",
+      "src": "apps/bad-parenting/",
+      "name": "Bad Parenting",
+      "catalogKey": "bad-parenting",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "ultrakill",
+      "image": "appicon/ultrakill.png",
+      "src": "apps/ultrakill/",
+      "name": "Ultrakill",
+      "catalogKey": "ultrakill",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "peopleplayground",
+      "image": "appicon/peopleplayground.png",
+      "src": "apps/people-playground/",
+      "name": "People Playground",
+      "catalogKey": "peopleplayground",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "crazycattle",
+      "image": "appicon/Crazy-Cattle-3D.jpg",
+      "src": "apps/crazycattle/",
+      "name": "Crazy Cattle 3D",
+      "catalogKey": "crazycattle",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "tanuki",
+      "image": "appicon/tanuki.png",
+      "src": "apps/tanuki/",
+      "name": "Tanuki Sunset",
+      "catalogKey": "tanuki",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "retrobowl",
+      "image": "appicon/retro-bowl.jpg",
+      "src": "apps/retrobowl/",
+      "name": "Retro Bowl",
+      "catalogKey": "retrobowl",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "2048",
+      "image": "appicon/2048.png",
+      "src": "apps/2048/",
+      "name": "2048",
+      "catalogKey": "2048",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "blockblast",
+      "image": "appicon/blockblast.jpg",
+      "src": "apps/blockblast/",
+      "name": "Block Blast!",
+      "catalogKey": "blockblast",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "granny2",
+      "image": "appicon/granny2.webp",
+      "src": "apps/granny2/",
+      "name": "Granny 2",
+      "catalogKey": "granny2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "granny",
+      "image": "appicon/granny.jpg",
+      "src": "apps/granny/",
+      "name": "Granny",
+      "catalogKey": "granny",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "60sbr",
+      "image": "appicon/60sbr.png",
+      "src": "apps/60sbr/",
+      "name": "60 Second Burger Run",
+      "catalogKey": "60sbr",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "nzp",
+      "image": "appicon/nzp.png",
+      "src": "apps/nzp/",
+      "name": "Nice.. Zombies: Portable",
+      "catalogKey": "nzp",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "retroarch",
+      "image": "appicon/retroarch.png",
+      "src": "apps/retroarch/",
+      "name": "RetroArch",
+      "catalogKey": "retroarch",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "astra_client",
+      "image": "appicon/astra.png",
+      "src": "apps/astra/?updated2",
+      "name": "Astra Client (Minecraft 1.8.8)",
+      "catalogKey": "astra_client",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "resent_client",
+      "image": "appicon/Resent.png",
+      "src": "apps/resent/5/",
+      "name": "Resent Client v5 (Minecraft 1.8.8)",
+      "catalogKey": "resent_client",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "mariobros2",
+      "image": "appicon/mario2.png",
+      "src": "https://static.arcadespot.com/retroemulator.php?system=nes&game=2017/11/super-mario-bros-2.nes",
+      "name": "Super Mario Bros 2",
+      "catalogKey": "mariobros2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "fly3",
+      "image": "appicon/learntofly3-min.png",
+      "src": "apps/fly/3",
+      "name": "Learn To Fly 3",
+      "catalogKey": "fly3",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "fly2",
+      "image": "appicon/learntofly2.png",
+      "src": "apps/fly/2",
+      "name": "Learn To Fly 2",
+      "catalogKey": "fly2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "fly",
+      "image": "appicon/learntofly1.jpg",
+      "src": "apps/fly/1",
+      "name": "Learn To Fly 1",
+      "catalogKey": "fly",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "DDLC",
+      "image": "appicon/DDLC.png",
+      "src": "apps/DDLC",
+      "name": "Doki Doki Literature Club",
+      "catalogKey": "DDLC",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "cookieclicker",
+      "image": "appicon/cookieclicker.png",
+      "src": "apps/cookieclicker",
+      "name": "Cookie Clicker",
+      "catalogKey": "cookieclicker",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "crow64",
+      "image": "appicon/crow.png",
+      "src": "apps/crow",
+      "catalogKey": "crow64",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "mario64",
+      "image": "appicon/mario54.webp",
+      "src": "apps/mario64",
+      "offline": "offline/mario64.html",
+      "cost": "10",
+      "name": "Super Mario 64",
+      "catalogKey": "mario64",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "wanas",
+      "image": "appicon/click-the-wawas.png",
+      "src": "apps/click-the-wawas/click-the-wawas.html",
+      "name": "Click the Wawas",
+      "offline": "apps/click-the-wawas/click-the-wawas.html",
+      "cost": "10",
+      "catalogKey": "wanas",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "fnf",
+      "image": "appicon/fnf.webp",
+      "src": "apps/fnf",
+      "name": "Friday Night Funkin",
+      "catalogKey": "fnf",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "backrooms",
+      "image": "appicon/1i6rgK.jpg",
+      "src": "apps/backrooms",
+      "name": "The Backrooms",
+      "catalogKey": "backrooms",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "tetris",
+      "image": "appicon/tetris.png",
+      "src": "apps/tetris",
+      "name": "Tetris",
+      "catalogKey": "tetris",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "deadshot",
+      "image": "appicon/deadshot.jpg",
+      "src": "https://deadshot.io/",
+      "name": "Deadshot",
+      "catalogKey": "deadshot",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "gojo",
+      "image": "appicon/backshots.jpeg",
+      "src": "apps/backshot/",
+      "name": "Back Shot Simulator",
+      "catalogKey": "gojo",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "hockey",
+      "image": "appicon/hockey.jpeg",
+      "src": "https://html-classic.itch.zone/html/8048196/HTML5/index.html",
+      "name": "Hockey",
+      "catalogKey": "hockey",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "hardware",
+      "image": "appicon/hardware.png",
+      "src": "https://html-classic.itch.zone/html/5114557/index.html",
+      "name": "Hardware Simulator",
+      "catalogKey": "hardware",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "eggdog",
+      "image": "appicon/eggdog.png",
+      "src": "apps/eggdog",
+      "name": "Egg Dog",
+      "catalogKey": "eggdog",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "smashkarts",
+      "image": "appicon/kartz.png",
+      "src": "https://smashkarts.io/",
+      "name": "Smash Karts",
+      "catalogKey": "smashkarts",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "rhythmhell",
+      "image": "appicon/hell.png",
+      "src": "apps/rhythm-hell",
+      "name": "Rhythm Hell",
+      "catalogKey": "rhythmhell",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "clubpenguin",
+      "image": "appicon/clubbin.png",
+      "src": "https://play.cplegacy.com/",
+      "name": "Club Penguin",
+      "catalogKey": "clubpenguin",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "smw2",
+      "image": "appicon/smw2.png",
+      "src": "https://static.arcadespot.com/retroemulator.php?system=snes&game=2016/08/super-mario-world-2.smc",
+      "name": "Super Mario World 2",
+      "catalogKey": "smw2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "n64emu",
+      "image": "appicon/n64.png",
+      "src": "apps/n64emu",
+      "name": "N64 Emulator",
+      "catalogKey": "n64emu",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "scratch",
+      "image": "appicon/scratch.webp",
+      "src": "apps/scratch",
+      "name": "Scratch Getting Over It",
+      "catalogKey": "scratch",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "srb2",
+      "image": "appicon/sonc.webp",
+      "src": "apps/srb2web",
+      "name": "Sonic Robo Blast 2",
+      "catalogKey": "srb2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "slope",
+      "image": "appicon/slope.webp",
+      "src": "apps/SlopeHD",
+      "name": "Slope",
+      "catalogKey": "slope",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "marlu",
+      "image": "appicon/marioz.webp",
+      "src": "apps/gba-games/launcher.html#superstar",
+      "name": "Super Mario Superstar Saga",
+      "catalogKey": "marlu",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "drift",
+      "image": "appicon/drift.webp",
+      "src": "apps/drift",
+      "name": "Drift Hunters",
+      "catalogKey": "drift",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "slimerancher",
+      "image": "appicon/slimerancher.webp",
+      "src": "slime/play/?fixeddir",
+      "offline": "slime/offline/Slimerancher_OFFLINEBUILD.html",
+      "cost": "20",
+      "name": "Slime Rancher Web",
+      "catalogKey": "slimerancher",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "tunnel",
+      "image": "appicon/tunnel.webp",
+      "src": "apps/tunnel",
+      "name": "Tunnel Rush",
+      "catalogKey": "tunnel",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "fnafb",
+      "image": "appicon/fnafb.webp",
+      "src": "apps/fnafb/index.html?never_redirect=true",
+      "name": "Five Nights At F### Boys",
+      "catalogKey": "fnafb",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "cat",
+      "image": "appicon/catmario.webp",
+      "src": "apps/cat",
+      "name": "Cat Mario",
+      "catalogKey": "cat",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "surfers",
+      "image": "appicon/surfers.webp",
+      "src": "apps/surfers",
+      "name": "Subway Surfers",
+      "catalogKey": "surfers",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "stickman",
+      "image": "appicon/stickman.webp",
+      "src": "apps/stickman",
+      "name": "Henry Stickman",
+      "catalogKey": "stickman",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "baldi",
+      "image": "appicon/baldi.webp",
+      "src": "apps/baldi",
+      "name": "Baldi's Basics",
+      "catalogKey": "baldi",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "osum",
+      "image": "appicon/osum.webp",
+      "src": "https://rodrig0v.github.io/webmania/",
+      "name": "osu!mania",
+      "catalogKey": "osum",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "candys1",
+      "image": "appicon/candys1.webp",
+      "src": "apps/candys1",
+      "name": "Five Nights At Candy's",
+      "catalogKey": "candys1",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "candys2",
+      "image": "appicon/candys2.webp",
+      "src": "apps/candys2",
+      "name": "Five Nights At Candy's 2",
+      "catalogKey": "candys2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "kirb",
+      "image": "appicon/kirb.webp",
+      "src": "https://static.arcadespot.com/retroemulator.php?system=snes&game=2016/05/kirby-super-star.smc",
+      "name": "Kirby Super Star",
+      "catalogKey": "kirb",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "smw",
+      "image": "appicon/smw.webp",
+      "src": "https://static.arcadespot.com/retroemulator.php?system=snes&game=2015/11/super-mario-world.smc",
+      "name": "Super Mario World",
+      "catalogKey": "smw",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "mc1",
+      "image": "appicon/minecrafticon.webp",
+      "src": "apps/minecraft/1.5.2",
+      "offline": "offline/minecraft/Eaglercraft_1.5_Offline_Download.html",
+      "cost": "10",
+      "name": "Eaglercraft (Minecraft 1.5.2)",
+      "catalogKey": "mc1",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "sonic1",
+      "image": "appicon/sonic1.webp",
+      "src": "apps/sonic1",
+      "name": "Sonic The Hedgehog",
+      "catalogKey": "sonic1",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "sonic2",
+      "image": "appicon/sonic2.webp",
+      "src": "https://static.arcadespot.com/retroemulator.php?system=sega&game=2016/08/sonic-the-hedgehog-2.gen",
+      "name": "Sonic The Hedgehog 2",
+      "catalogKey": "sonic2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "sonic3",
+      "image": "appicon/sonic3.webp",
+      "src": "apps/sonic3",
+      "name": "Sonic The Hedgehog 3",
+      "catalogKey": "sonic3",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "soniccd",
+      "image": "appicon/soniccd.webp",
+      "src": "https://static.arcadespot.com/retroemulator.php?system=sega&game=2017/06/sonic-cd-edition.gen",
+      "name": "Sonic CD",
+      "catalogKey": "soniccd",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "sonic3d",
+      "image": "appicon/sonic3d.webp",
+      "src": "https://static.arcadespot.com/retroemulator.php?system=sega&game=2016/08/sonic-3d-blast.gen",
+      "name": "Sonic 3D Blast",
+      "catalogKey": "sonic3d",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "emulator",
+      "image": "appicon/emulator.webp",
+      "src": "apps/dsandgba",
+      "name": "Emulator",
+      "catalogKey": "emulator",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "crossy",
+      "image": "appicon/crossy.webp",
+      "src": "apps/crossyroad/index.html?world=original",
+      "name": "Crossy Road",
+      "catalogKey": "crossy",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "fnafw",
+      "image": "appicon/fnafw.webp",
+      "src": "apps/fnafw",
+      "name": "FNAF World",
+      "catalogKey": "fnafw",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "fnaf",
+      "image": "appicon/fnaf1.webp",
+      "src": "apps/fnaf1",
+      "name": "Five Nights At Freddy's",
+      "catalogKey": "fnaf",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "fnaf2",
+      "image": "appicon/fnaf2.webp",
+      "src": "apps/fnaf2",
+      "name": "Five Nights At Freddy's 2",
+      "catalogKey": "fnaf2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "fnaf3",
+      "image": "appicon/fnaf3.webp",
+      "src": "apps/fnaf3",
+      "name": "Five Nights At Freddy's 3",
+      "catalogKey": "fnaf3",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "fnaf4",
+      "image": "appicon/fnaf4.webp",
+      "src": "apps/fnaf4",
+      "name": "Five Nights At Freddy's 4",
+      "catalogKey": "fnaf4",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "fnaf4h",
+      "image": "appicon/fnaf4h.webp",
+      "src": "apps/fnaf4h",
+      "name": "Five Nights At Freddy's 4 Halloween Edition",
+      "catalogKey": "fnaf4h",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "ucn",
+      "image": "appicon/ucn.webp",
+      "src": "apps/ucn",
+      "name": "Ultimate Custom Night",
+      "catalogKey": "ucn",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "taco",
+      "image": "appicon/taco.webp",
+      "src": "apps/tacospin",
+      "name": "Taco Spin",
+      "catalogKey": "taco",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "crash2",
+      "image": "appicon/crash2.webp",
+      "src": "https://static.arcadespot.com/retroemulator.php?system=ps1&game=2017/10/crashbandicoot2.pbp",
+      "name": "Crash Bandicoot 2",
+      "catalogKey": "crash2",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "roblox",
+      "image": "appicon/roblox.webp",
+      "src": "proxy#site=https://45.ip.nowgg.fun/apps/a/19900/b.html",
+      "name": "Roblox",
+      "catalogKey": "roblox",
       "license": "UNVERIFIED",
       "hosting": "external-source-pending-review"
     }
