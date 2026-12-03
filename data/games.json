@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "games": [
+    {
+      "id": "catalog-placeholder",
+      "title": "Your first game goes here",
+      "description": "Replace this placeholder with a game port whose source and license have been checked.",
+      "category": "Setup",
+      "thumbnail": "",
+      "launchUrl": "",
+      "sourceUrl": "",
+      "license": "UNVERIFIED",
+      "hosting": "pending"
+    }
+  ]
+}
