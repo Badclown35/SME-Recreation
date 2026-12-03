@@ -46,7 +46,7 @@ Do not treat `UNVERIFIED` as permission to redistribute. The launcher will label
 
 ## Current status
 
-The initial launcher, catalog loader, settings panel, styles, and documentation are starter implementations. The original complete SME catalog and backend have not yet been recovered.
+The initial launcher, catalog loader, settings panel, styles, and documentation are starter implementations. A user-provided SME catalog export has been imported as 327 metadata records. This does not include the original game files or establish redistribution rights.
 
 
 ## Catalog compatibility
@@ -55,6 +55,6 @@ The launcher accepts both the project's normalized format and SME-style records.
 
 Normalized entries use `title`, `thumbnail`, and `launchUrl`. SME-style entries can use `name`, `image`, `src`, and `type`; the loader maps those fields into the launcher's internal format and resolves relative assets against the inferred SME CDN base.
 
-This compatibility layer does not automatically download or mirror the original catalog. Add only a curated set of games after checking that each title is appropriate for the intended audience and that its code, assets, and hosting method are permitted. An unverified license is not permission to redistribute.
+The imported catalog preserves the supplied records and original fields. Duplicate source IDs receive a separate `catalogKey` so each record can be selected independently. Entries remain marked `UNVERIFIED`; metadata is not permission to redistribute game code, images, ROMs, or other assets. The launcher does not implement the original site's proxy behavior.
 
 External game pages remain inside the launcher's sandboxed iframe. The launcher intentionally does not implement proxy bypasses or unrestricted URL schemes.
