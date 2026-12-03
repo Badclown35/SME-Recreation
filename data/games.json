@@ -1,16 +1,215 @@
 {
-  "version": 1,
+  "version": 2,
+  "catalogSource": "SME-style records supplied by the user; curated starter subset",
   "games": [
     {
-      "id": "catalog-placeholder",
-      "title": "Your first game goes here",
-      "description": "Replace this placeholder with a game port whose source and license have been checked.",
-      "category": "Setup",
-      "thumbnail": "",
-      "launchUrl": "",
-      "sourceUrl": "",
+      "id": "chess-classic",
+      "title": "Chess Classic",
+      "description": "A classic strategy board game.",
+      "category": "Board & Puzzle",
+      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/chess-classic.jpg",
+      "launchUrl": "https://cdn.startmyeducation.net/apps/chess-classic/",
+      "sourceUrl": "https://startmyeducation.net/",
       "license": "UNVERIFIED",
-      "hosting": "pending"
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "a-small-world-cup",
+      "title": "A Small World Cup",
+      "description": "A compact soccer game.",
+      "category": "Sports",
+      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/a-small-world-cup.png",
+      "launchUrl": "https://cdn.startmyeducation.net/apps/a-small-world-cup/",
+      "sourceUrl": "https://startmyeducation.net/",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "beatblock",
+      "title": "BeatBlock",
+      "description": "A rhythm-based game.",
+      "category": "Rhythm",
+      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/beatblock.webp",
+      "launchUrl": "https://cdn.startmyeducation.net/apps/beatblock/",
+      "sourceUrl": "https://startmyeducation.net/",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "super-liquid-soccer",
+      "title": "Super Liquid Soccer",
+      "description": "A soccer game.",
+      "category": "Sports",
+      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/superliquidsoccer.webp",
+      "launchUrl": "https://cdn.startmyeducation.net/apps/superliquidsoccer/",
+      "sourceUrl": "https://startmyeducation.net/",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "nubbys-number-factory",
+      "title": "Nubby's Number Factory",
+      "description": "A number-focused game.",
+      "category": "Puzzle & Learning",
+      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/nubbys-number-factory.png",
+      "launchUrl": "https://cdn.startmyeducation.net/apps/nubbys-number-factory/",
+      "sourceUrl": "https://startmyeducation.net/",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "minesweeper-plus",
+      "title": "Minesweeper Plus",
+      "description": "A classic logic puzzle.",
+      "category": "Board & Puzzle",
+      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/minesweeper-plus.png",
+      "launchUrl": "https://cdn.startmyeducation.net/apps/minesweeper-plus",
+      "sourceUrl": "https://startmyeducation.net/",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "2048",
+      "title": "2048",
+      "description": "Combine matching tiles to reach the target number.",
+      "category": "Puzzle & Learning",
+      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/2048.png",
+      "launchUrl": "https://cdn.startmyeducation.net/apps/2048/",
+      "sourceUrl": "https://startmyeducation.net/",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "block-blast",
+      "title": "Block Blast!",
+      "description": "A block-placement puzzle.",
+      "category": "Puzzle & Learning",
+      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/blockblast.jpg",
+      "launchUrl": "https://cdn.startmyeducation.net/apps/blockblast/",
+      "sourceUrl": "https://startmyeducation.net/",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "tetris",
+      "title": "Tetris",
+      "description": "A classic falling-block puzzle.",
+      "category": "Puzzle & Learning",
+      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/tetris.png",
+      "launchUrl": "https://cdn.startmyeducation.net/apps/tetris",
+      "sourceUrl": "https://startmyeducation.net/",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "pac-man",
+      "title": "Pac-Man",
+      "description": "A classic maze game.",
+      "category": "Arcade",
+      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/pacman.png",
+      "launchUrl": "https://cdn.startmyeducation.net/apps/pacman/",
+      "sourceUrl": "https://startmyeducation.net/",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "sushi-cat",
+      "title": "Sushi Cat",
+      "description": "A casual physics puzzle.",
+      "category": "Puzzle & Learning",
+      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/sushi.jpg",
+      "launchUrl": "https://cdn.startmyeducation.net/apps/papas/Sushi-Cat.html",
+      "sourceUrl": "https://startmyeducation.net/",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "jelly-truck",
+      "title": "Jelly Truck",
+      "description": "A physics-based driving puzzle.",
+      "category": "Arcade",
+      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/jellytruck.png",
+      "launchUrl": "https://cdn.startmyeducation.net/apps/jellytruck/",
+      "sourceUrl": "https://startmyeducation.net/",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "monkey-mart",
+      "title": "Monkey Mart",
+      "description": "A casual shop-management game.",
+      "category": "Simulation",
+      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/monkey-mart.png",
+      "launchUrl": "https://cdn.startmyeducation.net/apps/MonkeyMart-fixed",
+      "sourceUrl": "https://startmyeducation.net/",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "fireboy-watergirl-1",
+      "title": "Fireboy and Watergirl",
+      "description": "A cooperative puzzle-platform game.",
+      "category": "Puzzle & Learning",
+      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/firewater/1.png",
+      "launchUrl": "https://cdn.startmyeducation.net/apps/firewater/1",
+      "sourceUrl": "https://startmyeducation.net/",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "fireboy-watergirl-2",
+      "title": "Fireboy and Watergirl 2",
+      "description": "A cooperative puzzle-platform game.",
+      "category": "Puzzle & Learning",
+      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/firewater/2.png",
+      "launchUrl": "https://cdn.startmyeducation.net/apps/firewater/2",
+      "sourceUrl": "https://startmyeducation.net/",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "fireboy-watergirl-3",
+      "title": "Fireboy and Watergirl 3",
+      "description": "A cooperative puzzle-platform game.",
+      "category": "Puzzle & Learning",
+      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/firewater/3.png",
+      "launchUrl": "https://cdn.startmyeducation.net/apps/firewater/3",
+      "sourceUrl": "https://startmyeducation.net/",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "fireboy-watergirl-4",
+      "title": "Fireboy and Watergirl 4",
+      "description": "A cooperative puzzle-platform game.",
+      "category": "Puzzle & Learning",
+      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/firewater/4.jpg",
+      "launchUrl": "https://cdn.startmyeducation.net/apps/firewater/4",
+      "sourceUrl": "https://startmyeducation.net/",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "cookie-clicker",
+      "title": "Cookie Clicker",
+      "description": "A casual incremental game.",
+      "category": "Casual",
+      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/cookieclicker.png",
+      "launchUrl": "https://cdn.startmyeducation.net/apps/cookieclicker",
+      "sourceUrl": "https://startmyeducation.net/",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
+    },
+    {
+      "id": "click-the-wawas",
+      "title": "Click the Wawas",
+      "description": "A casual clicking game.",
+      "category": "Casual",
+      "thumbnail": "https://cdn.startmyeducation.net/data/app-icons/appicon/click-the-wawas.png",
+      "launchUrl": "https://cdn.startmyeducation.net/apps/click-the-wawas/click-the-wawas.html",
+      "sourceUrl": "https://startmyeducation.net/",
+      "license": "UNVERIFIED",
+      "hosting": "external-source-pending-review"
     }
   ]
 }
