@@ -140,6 +140,16 @@
     if (!dialog || !frame) return;
     title.textContent = game.title;
     note.textContent = game.sourceUrl ? "Original source: " + game.sourceUrl + " · Verify permission before copying or hosting files." : "Only load games from sources you trust.";
+
+    // SME-hosted games need their own origin storage (for example localStorage).
+    // Keep the stricter sandbox for every other host.
+    var sandboxTokens = ["allow-scripts", "allow-forms", "allow-pointer-lock", "allow-presentation"];
+    try {
+      if (new URL(url).origin === "https://cdn.startmyeducation.net") {
+        sandboxTokens.push("allow-same-origin");
+      }
+    } catch (_) {}
+    frame.setAttribute("sandbox", sandboxTokens.join(" "));
     frame.src = url;
     dialog.showModal();
   }
@@ -181,7 +191,10 @@
 
   function closeGame() {
     var frame = document.getElementById("game-frame");
-    if (frame) frame.src = "about:blank";
+    if (frame) {
+      frame.src = "about:blank";
+      frame.setAttribute("sandbox", "allow-scripts allow-forms allow-pointer-lock allow-presentation");
+    }
   }
 
   global.GameDisplayLoader = { init: init, render: render, launchGame: launchGame, normalizeGame: normalizeGame };
