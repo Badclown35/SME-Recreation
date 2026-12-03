@@ -1,10 +1,13 @@
-/* Catalog loader and game launcher. Game entries are defined in data/games.json. */
+/* Catalog loader and game launcher. Supports the project's normalized catalog
+   and SME-style metadata records; it does not proxy or bypass source restrictions. */
 (function (global) {
   "use strict";
 
   var games = [];
   var activeCategory = "All";
   var activeView = "grid";
+  var SME_CDN_BASE = "https://cdn.startmyeducation.net/";
+  var SME_ICON_BASE = "https://cdn.startmyeducation.net/data/app-icons/";
 
   function escapeHtml(value) {
     return String(value == null ? "" : value).replace(/[&<>"']/g, function (char) {
@@ -12,17 +15,58 @@
     });
   }
 
-  function safeLocalOrHttpsUrl(value) {
+  function resolveCatalogAsset(value, kind, isSmeRecord) {
+    if (typeof value !== "string" || !value.trim()) return "";
+    var raw = value.trim();
     try {
-      var url = new URL(value, document.baseURI);
-      if (url.protocol !== "https:" && url.origin !== location.origin) return null;
-      if (url.protocol !== "https:" && url.origin === location.origin) return url.href;
-      return url.href;
-    } catch (_) { return null; }
+      var base = document.baseURI;
+      if (isSmeRecord && !/^(https?:)?\/\//i.test(raw)) {
+        if (raw.charAt(0) === "/") raw = raw.slice(1);
+        if (kind === "image" && raw.indexOf("data/") !== 0) {
+          base = SME_ICON_BASE;
+        } else {
+          base = SME_CDN_BASE;
+        }
+      }
+      var url = new URL(raw, base);
+      if (url.username || url.password) return "";
+      if (url.protocol === "https:") return url.href;
+      if (url.origin === location.origin && (url.protocol === "http:" || url.protocol === "https:")) return url.href;
+      return "";
+    } catch (_) {
+      return "";
+    }
+  }
+
+  function normalizeGame(entry, index) {
+    if (!entry || typeof entry !== "object") return null;
+    var isSmeRecord = Object.prototype.hasOwnProperty.call(entry, "src") ||
+      Object.prototype.hasOwnProperty.call(entry, "name") ||
+      Object.prototype.hasOwnProperty.call(entry, "image");
+    var title = entry.title || entry.name || "Untitled game";
+    var rawLaunch = entry.launchUrl || entry.src || "";
+    var rawImage = entry.thumbnail || entry.image || "";
+    var launchUrl = resolveCatalogAsset(rawLaunch, "launch", isSmeRecord);
+    var thumbnail = resolveCatalogAsset(rawImage, "image", isSmeRecord);
+    var id = entry.id == null ? "catalog-entry-" + index : String(entry.id);
+    var category = entry.category || entry.type || "Uncategorized";
+
+    return {
+      id: id,
+      title: String(title),
+      description: String(entry.description || ""),
+      category: String(category),
+      thumbnail: thumbnail,
+      launchUrl: launchUrl,
+      sourceUrl: typeof entry.sourceUrl === "string" ? entry.sourceUrl :
+        (isSmeRecord && /^https:\/\//i.test(rawLaunch) ? rawLaunch : ""),
+      license: entry.license || "UNVERIFIED",
+      hosting: entry.hosting || (isSmeRecord ? "external-source-pending-review" : "pending")
+    };
   }
 
   function card(game) {
-    var cover = game.thumbnail ? '<img loading="lazy" src="' + escapeHtml(safeLocalOrHttpsUrl(game.thumbnail) || "") + '" alt="">' : escapeHtml((game.title || "?").slice(0, 2).toUpperCase());
+    var cover = game.thumbnail ? '<img loading="lazy" src="' + escapeHtml(game.thumbnail) + '" alt="">' : escapeHtml((game.title || "?").slice(0, 2).toUpperCase());
     var license = game.license && game.license !== "UNVERIFIED" ? game.license : "License review needed";
     return '<article class="game-card">' +
       '<div class="game-cover">' + cover + '</div>' +
@@ -75,9 +119,9 @@
   function launchGame(id) {
     var game = games.find(function (entry) { return entry.id === id; });
     if (!game) return;
-    var url = game.launchUrl ? safeLocalOrHttpsUrl(game.launchUrl) : null;
+    var url = game.launchUrl ? resolveCatalogAsset(game.launchUrl, "launch", false) : null;
     if (!url) {
-      window.alert("This game has no valid launch URL yet.");
+      window.alert("This game has no valid launch URL yet. Check its source and catalog entry.");
       return;
     }
     var dialog = document.getElementById("game-dialog");
@@ -86,7 +130,7 @@
     var note = document.getElementById("active-game-note");
     if (!dialog || !frame) return;
     title.textContent = game.title;
-    note.textContent = game.sourceUrl ? "Source: " + game.sourceUrl + " · Check its license before redistribution." : "Only load games from sources you trust.";
+    note.textContent = game.sourceUrl ? "Original source: " + game.sourceUrl + " · Verify permission before copying or hosting files." : "Only load games from sources you trust.";
     frame.src = url;
     dialog.showModal();
   }
@@ -113,7 +157,8 @@
     fetch("data/games.json")
       .then(function (response) { if (!response.ok) throw new Error("HTTP " + response.status); return response.json(); })
       .then(function (data) {
-        games = Array.isArray(data.games) ? data.games : [];
+        var records = Array.isArray(data) ? data : (Array.isArray(data.games) ? data.games : []);
+        games = records.map(normalizeGame).filter(Boolean);
         renderCategories();
         render();
       })
@@ -130,6 +175,6 @@
     if (frame) frame.src = "about:blank";
   }
 
-  global.GameDisplayLoader = { init: init, render: render, launchGame: launchGame };
+  global.GameDisplayLoader = { init: init, render: render, launchGame: launchGame, normalizeGame: normalizeGame };
   document.addEventListener("DOMContentLoaded", init);
 })(window);
