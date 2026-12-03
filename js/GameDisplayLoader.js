@@ -20,14 +20,23 @@
     var raw = value.trim();
     try {
       var base = document.baseURI;
-      if (isSmeRecord && !/^(https?:)?\/\//i.test(raw)) {
+      var isAbsolute = /^(https?:)?\/\//i.test(raw);
+
+      if (isSmeRecord && !isAbsolute) {
         if (raw.charAt(0) === "/") raw = raw.slice(1);
-        if (kind === "image" && raw.indexOf("data/") !== 0) {
-          base = SME_ICON_BASE;
+
+        if (kind === "image") {
+          if (raw.indexOf("data/") !== 0) base = SME_ICON_BASE;
         } else {
-          base = SME_CDN_BASE;
+          // Match SME's AppPath(): catalog paths are relative to the CDN root,
+          // not an /apps/ subdirectory.
+          raw = raw.replace(/^apps?\//i, "");
+          base = /^slime\//i.test(raw)
+            ? new URL("/", location.origin).href
+            : SME_CDN_BASE;
         }
       }
+
       var url = new URL(raw, base);
       if (url.username || url.password) return "";
       if (url.protocol === "https:") return url.href;
